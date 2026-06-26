@@ -1,0 +1,28 @@
+GET http://localhost:3000/posts
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiZnVhZCIsImlhdCI6MTc4MjQ1MDM2NSwiZXhwIjoxNzgyNDUwMzg1fQ.yTad85RVVnwyUUz3jjzSZlykggDut9vglt2y3C51cgQ
+
+###
+
+DELETE http://localhost:4000/logout
+Content-Type: application/json
+
+{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiZnVhZCIsImlhdCI6MTc4MjQ1MDU2MH0.6Af1o8YrcgxmDO1k--OB8MhC3Yk3nL8_TYp6mOhxZbo"
+}
+
+###
+POST http://localhost:4000/token 
+Content-Type: application/json
+
+{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiZnVhZCIsImlhdCI6MTc4MjQ1MDU2MH0.6Af1o8YrcgxmDO1k--OB8MhC3Yk3nL8_TYp6mOhxZbo"
+}
+
+
+###
+POST http://localhost:4000/login
+Content-Type: application/json
+
+{
+  "username": "fuad"
+}
